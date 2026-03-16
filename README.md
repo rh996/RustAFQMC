@@ -1,5 +1,5 @@
 # Rust-ALM
-
+**This codebase is experimental and under active development using automatic agentic research.**
 A modern Rust implementation of the **Auxiliary-Field Quantum Monte Carlo (AFQMC)** framework.
 
 ## Overview
