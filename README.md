@@ -1,6 +1,6 @@
 # Rust-ALM
 
-A modern Rust implementation of the **Algorithms for Lattice Fermions (ALF)** framework.
+A modern Rust implementation of the **Auxiliary-Field Quantum Monte Carlo (AFQMC)** framework.
 
 ## Overview
 
@@ -46,3 +46,5 @@ cargo test -p alm-core -- --nocapture
 ## Purpose
 
 This project aims to provide a more maintainable, performant, and developer-friendly alternative to legacy Fortran-based AFQMC codes while maintaining rigorous physical validation against established benchmarks.
+
+This project is built by the framework similar to **Autoresearch** and **Ralph loop**.
