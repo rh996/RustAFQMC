@@ -1,0 +1,27 @@
+# Core ALF directory
+ALF/
+
+# Rust build artifacts
+target/
+
+# Simulation workspaces
+Test_Hubbard_4x4/
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+
+# Editor temporary files
+*.swp
+*~
+.vscode/
+.idea/
+
+# Environment and secrets
+.env
+.env.*

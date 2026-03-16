@@ -1,0 +1,9 @@
+[package]
+name = "alm-algebra"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+faer = { version = "0.19", features = ["std"] }
+num-complex = { version = "0.4", features = ["serde"] }
+serde = { version = "1.0", features = ["derive"] }

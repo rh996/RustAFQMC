@@ -1,0 +1,16 @@
+[package]
+name = "alm-core"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+alm-algebra = { path = "../alm-algebra" }
+alm-hamiltonian = { path = "../alm-hamiltonian" }
+faer = { version = "0.19.4", features = ["serde"] }
+num-complex = "0.4.6"
+rand = "0.8"
+serde = { version = "1.0", features = ["derive"] }
+rayon = "1.8"
+
+[dev-dependencies]
+alm-analysis = { path = "../alm-analysis" }

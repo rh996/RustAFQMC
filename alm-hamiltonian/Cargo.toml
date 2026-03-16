@@ -1,0 +1,11 @@
+[package]
+name = "alm-hamiltonian"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+alm-algebra = { path = "../alm-algebra" }
+alm-analysis = { path = "../alm-analysis" }
+faer = { version = "0.19", features = ["std"] }
+num-complex = "0.4"
+serde = { version = "1.0", features = ["derive"] }

@@ -1,0 +1,8 @@
+[workspace]
+members = [
+    "alm-algebra",
+    "alm-core",
+    "alm-analysis",
+    "alm-hamiltonian",
+]
+resolver = "2"
